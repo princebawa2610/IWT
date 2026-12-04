@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+    <style>
+        a:hover {
+            color: red;
+        }
+
+        li:first-child {
+            color: blue;
+        }
+
+        h1::before {
+            content: "★ ";
+        }
+
+        h1::after {
+            content: " ★";
+        }
+
+        p::first-letter {
+            font-size: 25px;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Webpage</h1>
+
+    <p>Welcome to the world of CSS styling.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Reading</li>
+        <li>Coding</li>
+        <li>Gaming</li>
+    </ul>
+
+    <a href="#">Visit Website</a>
+</body>
+</html>
