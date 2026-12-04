@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Events</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+
+        header {
+            background: #234567;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .events {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .event {
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+
+        .event img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        video {
+            width: 100%;
+            max-width: 700px;
+        }
+
+        footer {
+            background: #234567;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            main {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Events</h1>
+        <p>Explore our latest college activities</p>
+    </header>
+
+    <nav>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#media">Media</a>
+    </nav>
+
+    <main>
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="events">
+                <article class="event">
+                    <picture>
+                        <source srcset="tech.webp" type="image/webp">
+                        <img src="tech.jpg" alt="Technology exhibition"
+                             width="600" height="400" fetchpriority="high">
+                    </picture>
+                    <h3>Tech Fest</h3>
+                    <p>Explore technology and innovation.</p>
+                </article>
+
+                <article class="event">
+                    <img src="sports.jpg" alt="College sports event"
+                         width="600" height="400" loading="lazy">
+                    <h3>Sports Day</h3>
+                    <p>Enjoy exciting sports competitions.</p>
+                </article>
+
+                <article class="event">
+                    <img src="cultural.jpg" alt="Cultural performance"
+                         width="600" height="400" loading="lazy">
+                    <h3>Cultural Fest</h3>
+                    <p>Celebrate music, dance and culture.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Event Gallery</h2>
+            <img src="gallery.jpg" alt="College event gallery"
+                 width="800" height="450" loading="lazy"
+                 style="width:100%; height:auto;">
+        </section>
+
+        <section id="media">
+            <h2>Event Highlights</h2>
+            <video controls preload="metadata" poster="poster.jpg">
+                <source src="event.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>
