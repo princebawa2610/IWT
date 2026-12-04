@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Effects</title>
+    <style>
+        .card {
+            width: 200px;
+            padding: 20px;
+            background: lightblue;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            transition: background 0.5s;
+        }
+
+        button:hover {
+            background: orange;
+            transform: rotate(5deg);
+        }
+
+        img {
+            width: 150px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        h1 {
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from { transform: translateX(0); }
+            to { transform: translateX(50px); }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Effects</h1>
+
+    <div class="card">
+        <h2>Product Card</h2>
+        <p>Explore our products.</p>
+        <button>Buy Now</button>
+    </div>
+
+    <h2>Image</h2>
+    <img src="image.jpg" alt="Sample Image">
+</body>
+</html>
