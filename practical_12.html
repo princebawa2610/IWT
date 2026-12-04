@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <style>
+        /* Element selector */
+        p {
+            color: blue;
+        }
+
+        /* Class selector */
+        .info {
+            font-size: 18px;
+        }
+
+        /* ID selector */
+        #name {
+            color: red;
+        }
+
+        /* Attribute selector */
+        input[type="text"] {
+            background-color: lightyellow;
+        }
+
+        /* Combined selector */
+        div p {
+            font-weight: bold;
+        }
+
+        /* Specificity */
+        p.info {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Profile</h1>
+
+    <div>
+        <h2 id="name">Avi</h2>
+        <p class="info">Course: Computer Science</p>
+        <p>Year: First Year</p>
+    </div>
+
+    <label>Name:</label>
+    <input type="text" value="Avi">
+</body>
+</html>
